@@ -1125,6 +1125,7 @@ function answer(el,a,next){
 }
 
 function setMode(m){
+  countRun++; // invalida perguntas e avanços pendentes do jogo de contar
   mode = m;
   ["m1","m2","m3","m4","m5","m6"].forEach((id,i)=>document.getElementById(id).classList.toggle("on",i+1===m));
   ({1:mode1,2:mode2,3:mode3,4:mode4,5:mode5,6:mode6})[m]();
